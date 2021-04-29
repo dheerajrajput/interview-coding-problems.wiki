@@ -10,3 +10,7 @@ To remove an element into heap, remove first element and replace it with last el
 
 
 
+
+
+# Learning from heap implementation
+you cannot add an element into an Array List, use Linked List instead of Array List
